@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Fable &amp; Thread MERN Sample Store | Priyanshu Kumari Paswan</title>
+
+  <meta
+    name="description"
+    content="Fable &amp; Thread: a MERN sample e-commerce store with product filters, bag, checkout, orders and an admin page. Sample project with demo data. Built by Priyanshu Kumari Paswan."
+  />
+
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Fable &amp; Thread MERN Sample Store | Priyanshu Kumari Paswan" />
+  <meta property="og:description" content="MERN sample store: React, Express, MongoDB. Demo data only." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2305070d'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='30' font-weight='700' text-anchor='middle' fill='%2342e8ff'%3EPK%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style(5).css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GPRWLTDX1R"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-GPRWLTDX1R');
+</script>
+  <style>
+    body{background:var(--bg)}
+    .detail-nav{display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .back-link{font:700 10px var(--mono);letter-spacing:1.5px;color:var(--cyan);text-decoration:none;transition:.25s;white-space:nowrap}
+    .back-link:hover{color:#fff;text-shadow:0 0 12px rgba(66,232,255,.6)}
+    .detail-main{max-width:1100px;margin:0 auto;padding:140px 24px 80px}
+    .detail-head{margin-bottom:36px}
+    .detail-head .card-tag{font:10px var(--mono);color:var(--cyan);letter-spacing:1.5px;margin:0 0 14px}
+    .detail-head h1{font:700 clamp(26px,4vw,44px)/1.15 var(--display);margin:0 0 18px;color:var(--text)}
+    .detail-head .lede{color:var(--muted);line-height:1.8;font-size:15px;max-width:760px;margin:0 0 22px}
+    .video-shell{border:1px solid rgba(155,92,255,.3);background:#070a13;position:relative;margin:34px 0 46px}
+    .video-shell:after{content:"";position:absolute;right:0;top:0;width:34px;height:34px;border-top:1px solid var(--cyan);border-right:1px solid var(--cyan);opacity:.6;pointer-events:none}
+    .video-shell video{display:block;width:100%;height:auto;background:#000}
+    .video-caption{font:10px var(--mono);color:#8f96ab;letter-spacing:1px;padding:14px 18px;border-top:1px solid rgba(155,92,255,.18)}
+    .detail-section{margin:46px 0}
+    .detail-section h2{font:700 clamp(18px,2.4vw,26px)/1.2 var(--display);color:var(--text);margin:0 0 20px}
+    .detail-section h2 span{color:var(--purple2)}
+    .detail-section p{color:#aeb2c2;line-height:1.8;font-size:14px;max-width:820px}
+    .detail-section p b{color:#e5e2ef}
+    .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:8px}
+    .feature-card{background:linear-gradient(145deg,rgba(15,19,32,.88),rgba(8,11,20,.76));border:1px solid rgba(155,92,255,.18);padding:24px;position:relative}
+    .feature-card:after{content:"";position:absolute;right:0;top:0;width:34px;height:34px;border-top:1px solid var(--cyan);border-right:1px solid var(--cyan);opacity:.6}
+    .feature-card h3{font:700 13px var(--display);letter-spacing:1px;margin:0 0 12px;color:#e5e2ef}
+    .feature-card p{color:#aeb2c2;line-height:1.7;font-size:13px;margin:0;max-width:none}
+    .shot-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .shot{border:1px solid rgba(155,92,255,.18);background:#070a13;padding:10px}
+    .shot img{display:block;width:100%;height:auto}
+    .shot figcaption{font:10px var(--mono);color:#8f96ab;letter-spacing:1px;padding:12px 6px 4px}
+    .detail-actions{display:flex;gap:12px;flex-wrap:wrap;margin:40px 0 10px}
+    .detail-actions .btn{text-decoration:none;display:inline-block}
+    @media (max-width:720px){
+      .feature-grid,.shot-grid{grid-template-columns:1fr}
+      .detail-main{padding:120px 18px 60px}
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav detail-nav">
+    <a href="index.html" class="brand">PRIYANSHU<span>//</span>DEV</a>
+    <a href="index.html#projects" class="back-link">&larr; BACK TO PROJECTS</a>
+  </nav>
+
+  <main class="detail-main">
+    <header class="detail-head">
+      <p class="card-tag">PROJECT_05 // MERN // SAMPLE PROJECT</p>
+      <h1>FABLE &amp; THREAD: MERN SAMPLE STORE</h1>
+      <p class="lede">A sample e-commerce store for a fictional clothing brand, built to show a client what a full MERN shop looks like: browse and filter products, pick a size and colour, fill a bag, check out, and use an admin page. It runs on demo data only.</p>
+      <div class="chips"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Mongoose</span></div>
+    </header>
+
+    <section class="detail-section">
+      <h2>ABOUT THE <span>PROJECT</span></h2>
+      <p><b>Why I built it:</b> a small shop owner asked for a website to sell products and receive orders. Before building the real thing, I made a sample store so the client could see and try the layout and flow.</p>
+      <p><b>What I built:</b> a React front end talking to a Node/Express API. Data is stored in MongoDB through Mongoose models. The store covers the full path from browsing to order: product listing with filters, a product page with size and colour choice, a shopping bag, a checkout step with demo payment options (UPI, card, cash on delivery) and an orders record.</p>
+      <p><b>Admin:</b> an admin page for the shop owner to manage the store.</p>
+      <p><b>Note:</b> this is a sample project. The brand, products and orders are fictional demo data, and no real payments are taken.</p>
+    </section>
+
+    <section class="detail-section">
+      <h2>KEY <span>FEATURES</span></h2>
+      <div class="feature-grid">
+        <div class="feature-card"><h3>PRODUCT FILTERS</h3><p>Browse the catalogue and narrow it down with filters.</p></div>
+        <div class="feature-card"><h3>PRODUCT PAGE</h3><p>A detail page per product with size and colour options.</p></div>
+        <div class="feature-card"><h3>SHOPPING BAG</h3><p>Add items to a bag and review them before checkout.</p></div>
+        <div class="feature-card"><h3>CHECKOUT</h3><p>A checkout flow with demo UPI, card and cash on delivery options. No real payment is processed.</p></div>
+        <div class="feature-card"><h3>ORDERS</h3><p>Placed orders are saved to MongoDB through Mongoose models.</p></div>
+        <div class="feature-card"><h3>ADMIN PAGE</h3><p>An admin page for the shop owner side of the store.</p></div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>TECH <span>STACK</span></h2>
+      <div class="chips"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Mongoose</span></div>
+    </section>
+
+    <section class="detail-section">
+      <h2>IN <span>ACTION</span></h2>
+      <div class="shot-grid">
+        <figure class="shot"><img src="assets/fable-home.png" alt="Fable and Thread store home page: Wear the story hero with season banner and product photography" /><figcaption>HOME // HERO AND SEASON BANNER</figcaption></figure>
+        <figure class="shot"><img src="assets/fable-shop.png" alt="Fable and Thread product grid: category filters, sort dropdown and product cards with prices" /><figcaption>THE EDIT // FILTERS, SORT AND PRODUCT GRID</figcaption></figure>
+        <figure class="shot"><img src="assets/fable-product.png" alt="Fable and Thread product page: Sky Denim Jacket with price, colour and size pickers and add to bag" /><figcaption>PRODUCT // COLOUR, SIZE AND ADD TO BAG</figcaption></figure>
+        <figure class="shot"><img src="assets/fable-bag.png" alt="Fable and Thread shopping bag drawer: jacket in the bag with quantity controls and price" /><figcaption>BAG // SLIDE-OUT DRAWER WITH QUANTITY</figcaption></figure>
+        <figure class="shot"><img src="assets/fable-checkout.png" alt="Fable and Thread checkout: address form, order summary and demo UPI, card and cash on delivery options" /><figcaption>CHECKOUT // ORDER SUMMARY AND DEMO PAYMENT</figcaption></figure>
+      </div>
+    </section>
+
+    <div class="detail-actions">
+      <a href="index.html#projects" class="btn ghost">&larr; BACK TO PROJECTS</a>
+    </div>
+  </main>
+</body>
+</html>
